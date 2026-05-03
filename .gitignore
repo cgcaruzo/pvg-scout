@@ -1,0 +1,28 @@
+# dependencies
+node_modules
+.pnpm-store
+
+# next
+.next
+out
+build
+
+# environment
+.env
+.env.local
+.env.production
+
+# debug
+npm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.idea
+.vscode
